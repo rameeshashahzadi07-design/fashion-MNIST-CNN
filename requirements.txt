@@ -1,0 +1,7 @@
+torch
+torchvision
+mlflow>=2.14,<3
+optuna
+matplotlib
+scikit-learn
+numpy
